@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chinamedvisit.github.io/sitemap.xml
